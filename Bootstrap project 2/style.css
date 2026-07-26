@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#hero{
+    background-image:url(image/hero-bg-light.webp);
+    width: 100%;
+    min-height: 100vh;
+}
+
+#quick-start{
+    font-size: 1.8rem;
+}
+.navbar-nav  li a{
+    font-size: 1.2rem;
+}
+.navbar-nav  li a:hover{
+    color: blue;
+    transition: 1s;
+}
